@@ -2,8 +2,8 @@
 This Java code reverses all the content given to it
 
 Process:
- * User inputs content
- * Content is then printed onto file1.txt
- * Content is reversed
- * Reversed content is then printed onto file2.txt
+ 1. 🧑‍💻 User Inputs Content
+ 2. 💾 Content is then printed/saved onto file1.txt
+ 3. 🔄 Content is reversed
+ 4. 📝 Reversed content is then printed onto file2.txt
 
